@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 5px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 600px;
+    gap: 5px;
+}
+
+.title {
+    font-size: 1.5rem;
+}
+
+.total {
+    display: flex;
+    width: 100%;
+    gap: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+
+button {
+    outline: none;
+    border: none;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-size: 1.1rem;
+    width: 100%;
+    border-radius: 6px;
+}
+
+
+table {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+thead {
+    width: 100%;
+}
+
+tr {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+tbody {
+    width: 100%;
+}
+
+td {
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    width: 100%;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+  width: 100%;
+}
+
+thead {
+  background-color: #00f0f8;
+}
